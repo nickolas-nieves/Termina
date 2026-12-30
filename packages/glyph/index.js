@@ -145,7 +145,7 @@ export const rectsFor = (bits) => rectList(bits).join("");
  * No explicit fill unless asked, so the glyph inherits currentColor.
  */
 export function glyphSVG(bits, size, color) {
-  const px = size ? ` width="${size}" height="${size}"` : "";
+  const px = ` width="${size || 13}" height="${size || 13}"`;
   const fill = color ? ` fill="${color}"` : ` fill="currentColor"`;
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${N} ${N}"${px} shape-rendering="crispEdges"${fill}>${rectsFor(bits)}</svg>`;
 }

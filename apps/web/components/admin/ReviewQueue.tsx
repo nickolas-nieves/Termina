@@ -122,13 +122,13 @@ export function ReviewQueue({
                   {live ? (
                     <>
                       <span className="sub-tile was" title={`Published: ${live.name}`}>
-                        <Glyph pixels={live.pixels} size={34} />
+                        <Glyph pixels={live.pixels} size={39} />
                       </span>
                       <ArrowRight className="sub-arrow" size={13} />
                     </>
                   ) : null}
                   <span className="sub-tile" title="Submitted">
-                    <Glyph pixels={sub.pixels} size={34} />
+                    <Glyph pixels={sub.pixels} size={39} />
                   </span>
                 </div>
 
@@ -327,7 +327,7 @@ function AcceptDialog({
       {submission ? (
         <div className="sub-visual" style={{ marginBottom: 20 }}>
           <span className="sub-tile">
-            <Glyph pixels={submission.pixels} size={34} />
+            <Glyph pixels={submission.pixels} size={39} />
           </span>
           {submission.credit ? (
             <div className="sub-body">

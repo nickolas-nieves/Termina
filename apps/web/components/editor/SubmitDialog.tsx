@@ -122,13 +122,13 @@ export function SubmitDialog({
         {editing ? (
           <>
             <span className="sub-tile was" title="Currently published">
-              <Glyph pixels={editing.pixels} size={34} />
+              <Glyph pixels={editing.pixels} size={39} />
             </span>
             <ArrowRight className="sub-arrow" size={13}/>
           </>
         ) : null}
         <span className="sub-tile" title="Your version">
-          <Glyph pixels={pixels} size={34} />
+          <Glyph pixels={pixels} size={39} />
         </span>
         <div className="sub-body">
           <div className="sub-title">

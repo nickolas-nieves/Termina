@@ -16,8 +16,8 @@ npm install termina-icons
 ```jsx
 import { TerminalWindow, ArrowUp } from "termina-icons/react";
 
-<TerminalWindow />                        {/* 24px, currentColor */}
-<ArrowUp size={16} />
+<TerminalWindow />                        {/* 26px, currentColor */}
+<ArrowUp size={13} />
 <ArrowUp size={26} color="#9F2F2D" />
 <ArrowUp title="Back to top" />           {/* accessible name */}
 ```
@@ -41,9 +41,9 @@ when the icon is the only thing carrying the meaning.
 ### Sizing
 
 The glyphs are drawn on a 13-cell grid, so they are sharpest at whole multiples
-of 13 — 13, 26, 39, 52. At 24px (the default) the browser is scaling 13 cells
-into 24 pixels, which is fine at normal reading sizes but slightly soft. If you
-want them perfectly crisp, use `size={26}`.
+of 13 — 13, 26, 39, 52. The default is 26px. Other sizes scale 13 cells into a
+non-multiple of 13 pixels, so cell edges land on fractional pixels and look
+slightly soft. Use one of 13, 26, 39, or 52 for perfectly crisp icons.
 
 ## Without React
 

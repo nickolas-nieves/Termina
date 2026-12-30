@@ -122,7 +122,7 @@ export function Landing({ icons }: { icons: PublicIcon[] }) {
           {first ? (
             <div className="fact-meta">
               <span className="fact-tile sm">
-                <Glyph pixels={first.pixels} size={18} />
+                <Glyph pixels={first.pixels} size={13} />
               </span>
               <span className="fm-name">{first.name}</span>
               <code>{first.slug}</code>
@@ -152,7 +152,7 @@ export function Landing({ icons }: { icons: PublicIcon[] }) {
           </span>
 
           <span className="res-go">
-            <Download size={16}/>
+            <Download size={13}/>
           </span>
         </button>
         <Link className="res" href="/editor">
@@ -163,7 +163,7 @@ export function Landing({ icons }: { icons: PublicIcon[] }) {
             </span>
           </span>
           <span className="res-go">
-            <LinkIcon size={16}/>
+            <LinkIcon size={13}/>
           </span>
         </Link>
         <a
@@ -179,7 +179,7 @@ export function Landing({ icons }: { icons: PublicIcon[] }) {
             </span>
           </span>
           <span className="res-go">
-            <ExternalLink size={16}/>
+            <ExternalLink size={13}/>
           </span>
         </a>
         <a
@@ -195,7 +195,7 @@ export function Landing({ icons }: { icons: PublicIcon[] }) {
             </span>
           </span>
           <span className="res-go">
-            <ExternalLink size={16}/>
+            <ExternalLink size={13}/>
           </span>
         </a>
       </section>

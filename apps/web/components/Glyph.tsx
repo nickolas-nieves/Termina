@@ -23,7 +23,7 @@ export function Glyph({
     <svg
       xmlns="http://www.w3.org/2000/svg"
       viewBox={`0 0 ${N} ${N}`}
-      {...(size ? { width: size, height: size } : {})}
+      {...(size ? { width: size, height: size } : { width: 13, height: 13 })}
       shapeRendering="crispEdges"
       fill="currentColor"
       className={className}

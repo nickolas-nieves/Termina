@@ -162,7 +162,7 @@ export function PublishDialog({
               {plan.added.map((i) => (
                 <li className="diff-add" key={`a-${i.slug}`}>
                   <span className="diff-mark" aria-label="added">+</span>
-                  <span className="diff-tile"><Glyph pixels={i.pixels} size={16} /></span>
+                  <span className="diff-tile"><Glyph pixels={i.pixels} size={13} /></span>
                   {i.slug}
                   {i.credit ? <span style={{ opacity: 0.6 }}>by {i.credit}</span> : null}
                 </li>
@@ -170,7 +170,7 @@ export function PublishDialog({
               {plan.modified.map((i) => (
                 <li className="diff-mod" key={`m-${i.slug}`}>
                   <span className="diff-mark" aria-label="changed">~</span>
-                  <span className="diff-tile"><Glyph pixels={i.pixels} size={16} /></span>
+                  <span className="diff-tile"><Glyph pixels={i.pixels} size={13} /></span>
                   {i.slug}
                 </li>
               ))}

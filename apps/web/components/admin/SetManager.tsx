@@ -357,7 +357,7 @@ export function SetManager({ entries: initial }: { entries: Entry[] }) {
                         title="Select for a bulk action — shift-click for a range"
                         onClick={(e) => toggleSelect(entry, index, e.shiftKey)}
                       >
-                        {checked ? <Check size={11} /> : null}
+                        {checked ? <Check size={13} /> : null}
                       </button>
                     ) : null}
 

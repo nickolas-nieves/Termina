@@ -103,7 +103,7 @@ export function toRects(pixels) {
 export function toSVG(slug, { size, color = "currentColor" } = {}) {
   const icon = bySlug.get(slug);
   if (!icon) return undefined;
-  const dims = size ? \` width="\${size}" height="\${size}"\` : "";
+  const dims = \` width="\${size || 13}" height="\${size || 13}"\`;
   const body = toRects(icon.pixels)
     .map((r) => \`<rect x="\${r.x}" y="\${r.y}" width="\${r.w}" height="1"/>\`)
     .join("");
@@ -162,7 +162,7 @@ const GRID = ${N};
 
 function make(name, runs) {
   const Icon = forwardRef(function TerminaIcon(
-    { size = 24, color = "currentColor", title, ...rest },
+    { size = 26, color = "currentColor", title, ...rest },
     ref
   ) {
     return createElement(
@@ -216,7 +216,7 @@ writeFileSync(
 import type { ForwardRefExoticComponent, RefAttributes, SVGProps } from "react";
 
 export interface TerminaIconProps extends Omit<SVGProps<SVGSVGElement>, "ref"> {
-  /** Rendered width and height in px. Default 24. */
+  /** Rendered width and height in px. Default 26. */
   size?: number | string;
   /** Fill colour. Default "currentColor". */
   color?: string;

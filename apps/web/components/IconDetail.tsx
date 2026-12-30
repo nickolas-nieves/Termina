@@ -25,7 +25,7 @@ export function IconDetail({ icon }: { icon: PublicIcon }) {
     {
       id: "react",
       title: "React — termina-icons",
-      code: `import { ${comp} } from "termina-icons";\n\n<${comp} size={24} />`,
+      code: `import { ${comp} } from "termina-icons";\n\n<${comp} size={26} />`,
     },
     {
       id: "sprite",
